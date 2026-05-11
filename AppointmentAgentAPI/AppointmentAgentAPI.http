@@ -1,0 +1,6 @@
+@AppointmentAgentAPI_HostAddress = http://localhost:5121
+
+GET {{AppointmentAgentAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

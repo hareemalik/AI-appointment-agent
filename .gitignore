@@ -1,0 +1,16 @@
+# Node
+node_modules/
+
+# Angular
+dist/
+
+# .NET
+bin/
+obj/
+
+# VS
+.vs/
+
+# Secrets
+google-service-account.json
+appsettings.Development.json
